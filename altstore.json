@@ -1,0 +1,24 @@
+{
+  "name": "Kingho AltStore",
+  "identifier": "com.kingho.source",
+  "apps": [
+    {
+      "name": "JinjingNavi",
+      "bundleIdentifier": "com.jinjingnavi.app",
+      "developerName": "KinghoWang",
+      "localizedDescription": "外地车进京避摄导航：进京证卡口规避 + 附近停车 + 尾号限行",
+      "iconURL": "https://github.com/KinghoWang.png",
+      "tintColor": "#1f6feb",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-08-17",
+          "downloadURL": "https://github.com/KinghoWang/jinjingnavi/releases/download/v1.0-1/JinjingNavi-1.0-1.ipa",
+          "size": 21875200,
+          "minOSVersion": "26.5"
+        }
+      ]
+    }
+  ]
+}
